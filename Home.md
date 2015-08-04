@@ -8,7 +8,6 @@ Welcome to the melanomics wiki!
  * *transcriptome* - contains the scripts for the transcriptome sequence workflow
 
 ### Not on this git
-
-#### Data
-#### Analysis
-#### Tools
+1. [Data](Data)
+2. Analysis
+3. Tools
