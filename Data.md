@@ -1,3 +1,43 @@
 The external databases such as human genome reference GrCh37, gene annotations, cancer mutations (COSMIC), 1000 Genome Project etc. used for various analyses by the **Scripts** are in the data folder. On gaia, this data folder is at ```/work/projects/melanomics/data/```.
 The following resources are contained in this folder - 
 
+* 1kg
+* activeDriver
+* adapter
+* annotation
+* berger_prex2_nature
+* broad
+* broad2
+* cancerminer
+* cghub
+* commonly_mutated
+* cosmic
+* dbsnp
+* dgv
+* ensembl_index
+* GEO
+* GRCh37
+* hg19
+* Hofree2013
+* human_omni1
+* Index_Ensembl
+* Index_NCBI
+* isb
+* lncrnadb
+* NCBI
+* NCBI_index
+* old_refGenome
+* patrickEnc
+* primary.RNASeqV2.txt
+* rawdata
+* references_files
+* refseq
+* repbase
+* repeatMasker
+* repeats
+* rRNAfile
+* tcga
+* tcga_genome
+* tcga_level3
+* testDatasetForDefuse
+* viruses
