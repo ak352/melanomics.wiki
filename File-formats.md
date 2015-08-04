@@ -13,7 +13,7 @@ A tab-separated file with 1 header line with the fields - *variantId, chromosome
 
 The coordinate is 0-based. The column of the sample_id, in this case patient_2 contains the genotype, which could be 00 (no variant), 01 (heterozygous), 11 (homozygous), NN (fully no-call), 1N (1 allele no-call, 1 variant allele), 0N (1 allele no called, 1 non-variant allele).
 
-#### (VCF)[http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41]
+#### [VCF](http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41)
 
 ### Alignments - BAM file format
 ### BED format
