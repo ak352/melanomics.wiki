@@ -9,5 +9,5 @@ Welcome to the melanomics wiki!
 
 ### Not on this git
 1. [Data](Data)
-2. Analysis
-3. Tools
+2. [Analysis](Analysis)
+3. [Tools] (Tools)
