@@ -1,5 +1,5 @@
 ### Variants
-    Complete Genomics testvariants format - a tab-separated file with 1 header line with the fields - `variantId, chromosome, begin, end, varType, reference, alleles, xRef, <sample_id>`, followed by the variant entries. For example, the example file below contains 4 variants (1 homozygous and 3 heterozygous). 
+    Complete Genomics testvariants format - a tab-separated file with 1 header line with the fields - *variantId, chromosome, begin, end, varType, reference, alleles, xRef, <sample_id>*, followed by the variant entries. For example, the example file below contains 4 variants (1 homozygous and 3 heterozygous). 
 
     ```
     variantId	chromosome	begin	end	varType	reference	alleleSeq	xRef	patient_2	
