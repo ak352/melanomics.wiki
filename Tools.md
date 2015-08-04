@@ -1,0 +1,1 @@
+All the commonly used tools (bwa, tophat, samtools, bcftools, vcftools, bedtools, GATK, annovar, cgatools etc.) are stored in the tools folder. On gaia, this tools folder is at ```/work/projects/melanomics/tools/```.
