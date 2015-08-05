@@ -9,5 +9,5 @@ Welcome to the melanomics wiki!
 
 ### Not on this git
 1. [Data](Data) - on gaia at ```/work/projects/melanomics/data/```
-2. [Analysis](Analysis) - on gaia at ```/work/projects/melanomics/analysis/```
+2. [Analysis]() - on gaia at ```/work/projects/melanomics/analysis/```
 3. [Tools] (Tools) - on gaia at ```/work/projects/melanomics/tools/```
